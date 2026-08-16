@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://trackweeb.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trackweeb.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trackweeb.com/"/>
+  </url>
+  <url>
+    <loc>https://trackweeb.com/track</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trackweeb.com/track"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trackweeb.com/track"/>
+  </url>
+  <url>
+    <loc>https://trackweeb.com/services</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trackweeb.com/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trackweeb.com/services"/>
+  </url>
+  <url>
+    <loc>https://trackweeb.com/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trackweeb.com/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trackweeb.com/about"/>
+  </url>
+  <url>
+    <loc>https://trackweeb.com/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trackweeb.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trackweeb.com/contact"/>
+  </url>
+</urlset>
